@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Une tus fragmentos de vídeo automáticamente.">
+  <title>ÑERO EDITOR</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="manifest" href="./manifest.webmanifest">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo">Ñ</div>
+      <div>
+        <h1>ÑERO EDITOR</h1>
+        <p>VIDEO JOINER</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <span class="tag">VIDEO TOOL</span>
+      <h2>Un solo vídeo.<br><span>Sin complicaciones.</span></h2>
+      <p>Selecciona tus fragmentos y deja que Ñero Editor haga el trabajo.</p>
+    </section>
+
+    <section class="panel">
+      <label class="select-button" for="files">
+        <span>＋</span>
+        Seleccionar fragmentos DAT
+      </label>
+      <input id="files" type="file" accept=".dat,.ts,.mp4,.m4v,.mkv" multiple>
+
+      <div id="fileInfo" class="file-info">
+        Ningún archivo seleccionado
+      </div>
+
+      <div id="fileList" class="file-list"></div>
+
+      <div class="progress-area">
+        <div class="progress-label">
+          <span id="status">Esperando archivos</span>
+          <span id="percent">0%</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress" class="progress"></div>
+        </div>
+      </div>
+
+      <button id="join" class="join-button" disabled>
+        UNIR VÍDEOS
+      </button>
+
+      <a id="download" class="download-button hidden">
+        DESCARGAR MP4
+      </a>
+
+      <p class="privacy">
+        🔒 Tus vídeos se procesan localmente en el navegador.
+      </p>
+    </section>
+
+    <footer>ÑERO EDITOR · VERSIÓN 1.0</footer>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

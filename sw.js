@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "nero-editor-v1";
+const CACHE_NAME = "nero-editor-v2";
 
 const FILES = [
   "./",
